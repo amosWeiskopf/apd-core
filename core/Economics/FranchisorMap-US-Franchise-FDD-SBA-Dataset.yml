@@ -1,0 +1,38 @@
+---
+title: FranchisorMap US Franchise FDD & SBA Loan Dataset
+homepage: https://franchisormap.com/studies
+category: Economics
+description: Structured public-record dataset of 1,989 US franchise systems compiled from 4,280 official state Franchise Disclosure Documents (2022 to 2026) and 35,217 matched federal SBA 7(a) and 504 FOIA loans. Includes Item 20 outlet counts and 3-year turnover, Item 5/6/7 fee and investment schedules, Item 19 disclosure flags, Item 21 audited equity and going-concern flags, state fee-escrow/bond addenda, opening-target hit rates, and 15 private equity/multi-brand rollup groupings. Zero personal franchisee contact PII; available as CC BY 4.0 CSVs and per-brand JSON/Markdown endpoints.
+version: 2026.12
+keywords: franchising, Franchise Disclosure Document, FDD, SBA 7(a) loans, SBA 504 loans, small business finance, private equity rollups, public records, United States
+temporal: 2022-2026
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset/blob/main/README.md
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: FranchisorMap
+    web: https://franchisormap.com/
+organization:
+  - name: FranchisorMap
+    web: https://franchisormap.com/
+issued_time: 2026.12
+sources:
+  - name: Full US Franchise Brand Ledger CSV (1,989 brands)
+    access_url: https://raw.githubusercontent.com/amosWeiskopf/us-franchise-fdd-sba-dataset/main/brands_2026_full.csv
+  - name: SBA 7(a)/504 Franchise Loan Charge-Off Leaders CSV (512 brands, 10+ loans)
+    access_url: https://raw.githubusercontent.com/amosWeiskopf/us-franchise-fdd-sba-dataset/main/sba_charge_off_leaders_2026.csv
+  - name: Private Equity & Multi-Brand Franchise Rollups CSV (15 platforms, 142 brands)
+    access_url: https://raw.githubusercontent.com/amosWeiskopf/us-franchise-fdd-sba-dataset/main/private_equity_rollups_2026.csv
+  - name: Public-Record Studies Hub & Live JSON Endpoints
+    access_url: https://franchisormap.com/studies
+references:
+  - title: FranchisorMap GitHub Open Dataset Release (v2026.12)
+    reference: https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset
+  - title: Deterministic Extraction & Risk Score Methodology
+    reference: https://franchisormap.com/methodology
