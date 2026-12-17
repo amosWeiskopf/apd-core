@@ -1,0 +1,41 @@
+---
+title: England Care Home CQC Rating Age (152 Councils) 2026
+homepage: https://github.com/amosWeiskopf/england-care-home-cqc-rating-age
+category: Healthcare
+description: Council-level CQC inspection rating age, inherited rating counts, active care home counts, bed capacity, and Food Standards Agency food hygiene match counts across all 14,876 active CQC-registered care homes in all 152 English local authorities. Reconciled against live CQC profiles and published as CSV and JSON with provenance, SHA-256 checksums, and a permanent Zenodo DOI.
+version: 2026.12
+keywords: United Kingdom, England, CQC, care homes, elder care, social care, nursing homes, healthcare regulation, inspection age, food hygiene
+image:
+temporal: 2026-12
+spatial: England, United Kingdom
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://github.com/amosWeiskopf/england-care-home-cqc-rating-age/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: CareKeep
+    web: https://carekeep.co.uk/
+organization:
+  - name: CareKeep (Tevelis Limited)
+    web: https://carekeep.co.uk/
+issued_time: 2026-12-16
+sources:
+  - name: Zenodo permanent archive (DOI 10.5281/zenodo.25325710)
+    access_url: https://doi.org/10.5281/zenodo.25325710
+  - name: CSV download (all 152 councils)
+    access_url: https://raw.githubusercontent.com/amosWeiskopf/england-care-home-cqc-rating-age/main/england-councils-summary.csv
+  - name: JSON download (all 152 councils)
+    access_url: https://raw.githubusercontent.com/amosWeiskopf/england-care-home-cqc-rating-age/main/england-councils-summary.json
+  - name: HuggingFace Datasets mirror
+    access_url: https://huggingface.co/datasets/amoswskpf/england-care-home-cqc-rating-age
+references:
+  - title: CareKeep State of Care Home Ratings in England (152 Councils)
+    reference: https://carekeep.co.uk/state-of-care-home-ratings/
+  - title: Care Quality Commission (CQC) Open Data
+    reference: https://www.cqc.org.uk/about-us/transparency/using-cqc-data
+  - title: Food Standards Agency (FSA) Food Hygiene Rating Data
+    reference: https://ratings.food.gov.uk/open-data
