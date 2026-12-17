@@ -1,0 +1,36 @@
+---
+title: 2026 US Franchise FDD and SBA Loan Dataset (FranchisorMap)
+homepage: https://doi.org/10.5281/zenodo.25311210
+category: Finance
+description: Open public-record dataset covering 1,989 US franchise systems compiled from 4,361 state-registered Franchise Disclosure Documents (CA, MN, WI, WA), 35,217 matched SBA 7(a) and 504 franchise loans (plus 65,427 bank-level loans totaling $40.6B across 1,751 SBA lenders), and 726 parsed Item 8 supply-chain and vendor rebate disclosures. Archived on Zenodo with a DOI and mirrored on Hugging Face, Kaggle, and GitHub under CC BY 4.0.
+version: '2026-12-17'
+keywords: franchise, FDD, SBA loans, 7(a), 504, small business lending, Item 8, vendor rebates, private equity, public records
+temporal: 2010-2026
+spatial: United States
+access_level: public
+copyrights: Underlying US SBA FOIA loan records and state-filed FDDs are public records. Compiled dataset released under CC BY 4.0 by FranchisorMap.
+language: en
+license: CC BY 4.0
+publisher:
+- name: FranchisorMap
+  web: https://franchisormap.com/
+organization:
+- name: FranchisorMap
+  web: https://franchisormap.com/
+issued_time: '2026.12'
+sources:
+- name: brands_2026_full.csv
+  access_url: https://zenodo.org/records/25311210/files/brands_2026_full.csv?download=1
+- name: sba_bank_lending_2026.csv
+  access_url: https://zenodo.org/records/25311210/files/sba_bank_lending_2026.csv?download=1
+- name: item_8_supply_chain_2026.csv
+  access_url: https://zenodo.org/records/25311210/files/item_8_supply_chain_2026.csv?download=1
+references:
+- title: Zenodo archive (DOI 10.5281/zenodo.25311210)
+  reference: https://doi.org/10.5281/zenodo.25311210
+- title: FranchisorMap open studies and browser SQL sandbox
+  reference: https://franchisormap.com/studies
+- title: Hugging Face dataset mirror
+  reference: https://huggingface.co/datasets/amoswskpf/us-franchise-fdd-sba-2026
+- title: GitHub dataset repository
+  reference: https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset
